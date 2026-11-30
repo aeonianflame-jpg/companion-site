@@ -122,8 +122,8 @@ export const BIOMARKERS = {
 };
 
 // Size limits. The build shrinks the per type caps until everything fits the budget.
-export const CAPS = { openPerType: 200, closedPerType: 50, quotaPerCountry: 20, newPerType: 8, facilitiesPerCountry: 150, trialsPerFacility: 15 };
-export const BUDGET_BYTES = 1_500_000;
+export const CAPS = { openPerType: 400, closedPerType: 60, quotaPerCountry: 40, newPerType: 8, facilitiesPerCountry: 150, trialsPerFacility: 15 };
+export const BUDGET_BYTES = 6_000_000;
 export const CLOSED_WINDOW_DAYS = 90;
 export const NEW_WINDOW_DAYS = 7;
 export const CHANGE_KEEP_DAYS = 7;
