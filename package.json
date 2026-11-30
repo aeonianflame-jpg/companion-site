@@ -1,0 +1,12 @@
+{
+  "name": "companion-site",
+  "private": true,
+  "type": "module",
+  "description": "Daily public data for the cancer companion app: open and recently closed trials from ClinicalTrials.gov, and new oncology approvals from FDA and EMA.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs --out out",
+    "fixtures": "node test/make-fixtures.mjs",
+    "test": "node --test test/build.test.mjs"
+  }
+}
